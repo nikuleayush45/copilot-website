@@ -1,18 +1,18 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ayush | Portfolio</title>
+    <meta name="theme-color" content="#0b1020">
+    <meta name="description" content="Ayush Nikule's personal portfolio — computer science student and aspiring web developer.">
+    <title>Ayush Nikule | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <nav>
-            <h2>Ayush.</h2>
-            <ul>
+    <header class="site-header">
+        <nav class="nav-shell" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Ayush Nikule, home">Ayush<span>.</span></a>
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -21,44 +21,97 @@
         </nav>
     </header>
 
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <p>Hello, I'm</p>
-            <h1>Ayush Nikule</h1>
-            <h3>Web Developer & Student</h3>
-            <p>Welcome to my personal portfolio website.</p>
-            <a href="#about" class="btn">Explore More</a>
-        </div>
-    </section>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="hero-content">
+                <p class="eyebrow"><span class="status-dot"></span> Computer Science Student</p>
+                <h1>Hello, I'm <span>Ayush Nikule</span></h1>
+                <h2>Web Developer &amp; Student</h2>
+                <p class="hero-description">I enjoy turning ideas into clean, thoughtful websites while learning something new with every project.</p>
+                <div class="hero-actions">
+                    <a href="#about" class="btn btn-primary">Get to know me <span aria-hidden="true">→</span></a>
+                    <a href="#contact" class="btn btn-secondary">Get in touch</a>
+                </div>
+            </div>
+            <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span></span></a>
+        </section>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            Hello! My name is Ayush. I am a Computer Science student.
-            I enjoy learning new technologies and creating websites.
-            My goal is to become a successful software developer.
-        </p>
-    </section>
+        <section id="about" class="content-section">
+            <div class="section-shell">
+                <div class="section-heading">
+                    <p class="eyebrow">A little about me</p>
+                    <h2>Curious by nature.<br><span>Building for the web.</span></h2>
+                </div>
+                <div class="about-card">
+                    <div class="about-mark" aria-hidden="true">A<span>.</span></div>
+                    <div class="about-copy">
+                        <h3>Hi, I'm Ayush.</h3>
+                        <p>I'm a Computer Science student from Maharashtra, India. I enjoy learning new technologies and creating websites that are clear, useful, and enjoyable to explore.</p>
+                        <p>My goal is to grow into a thoughtful software developer, one project and one new idea at a time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <section id="skills">
-        <h2>My Skills</h2>
-        <div class="skills-container">
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">Python</div>
-        </div>
-    </section>
+        <section id="skills" class="content-section skills-section">
+            <div class="section-shell">
+                <div class="section-heading">
+                    <p class="eyebrow">What I'm learning</p>
+                    <h2>Tools in my <span>toolkit.</span></h2>
+                    <p class="section-intro">A growing set of skills I use to explore ideas and build on the web.</p>
+                </div>
+                <div class="skills-container">
+                    <article class="skill-card">
+                        <span class="skill-number">01</span>
+                        <h3>HTML</h3>
+                        <p>Semantic structure for accessible, well-organized pages.</p>
+                    </article>
+                    <article class="skill-card">
+                        <span class="skill-number">02</span>
+                        <h3>CSS</h3>
+                        <p>Layouts, responsive design, and expressive visual details.</p>
+                    </article>
+                    <article class="skill-card">
+                        <span class="skill-number">03</span>
+                        <h3>JavaScript</h3>
+                        <p>Learning the foundations of interactive web experiences.</p>
+                    </article>
+                    <article class="skill-card">
+                        <span class="skill-number">04</span>
+                        <h3>Python</h3>
+                        <p>Practicing programming fundamentals and problem-solving.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Email: ayush@example.com</p>
-        <p>Location: Maharashtra, India</p>
-    </section>
+        <section id="contact" class="content-section contact-section">
+            <div class="section-shell">
+                <div class="contact-card">
+                    <div class="section-heading">
+                        <p class="eyebrow">Have a project in mind?</p>
+                        <h2>Let's start a <span>conversation.</span></h2>
+                        <p class="section-intro">I'm always happy to connect, share ideas, and talk about what we're building.</p>
+                    </div>
+                    <div class="contact-details">
+                        <a class="contact-link" href="mailto:ayush@example.com">
+                            <span class="contact-label">Email</span>
+                            <span>ayush@example.com <span aria-hidden="true">↗</span></span>
+                        </a>
+                        <div class="contact-link">
+                            <span class="contact-label">Based in</span>
+                            <span>Maharashtra, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
-    <footer>
-        <p>© 2026 Ayush Nikule | All Rights Reserved</p>
+    <footer class="site-footer">
+        <p>© 2026 Ayush Nikule <span>·</span> Made with curiosity.</p>
+        <a href="#home">Back to top ↑</a>
     </footer>
-
 </body>
 </html>
